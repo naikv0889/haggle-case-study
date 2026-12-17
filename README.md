@@ -2,6 +2,8 @@
 
 **AI-assisted carrier recovery · Eranova AI Hackathon · Second place**
 
+<img src="assets/haggle-dashboard.jpeg" width="100%" alt="Haggle dispatch desk: a dropped load from Columbus, OH to Fort Worth, TX on a map with carrier terminals, four carrier negotiations by text, and the carrier's phone view.">
+
 Haggle is a team-built prototype for recovering a shipment when a carrier drops a load shortly before pickup. Four of us built it in six hours against a demo transportation management system at Eranova's AI hackathon in Charlotte.
 
 ## The workflow
